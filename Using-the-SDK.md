@@ -1,5 +1,3 @@
-# Using the SDK
-
 ### Introduction
 
 VectorAudio features a simple interface to allow you to read in real time which stations are transmitting on all the channels you are listening to. This can be useful in the development of a Radio Direction Finder tool, for example.
