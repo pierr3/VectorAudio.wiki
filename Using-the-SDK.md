@@ -4,7 +4,7 @@ VectorAudio features a simple interface to allow you to read in real time which 
 
 ### Interface
 
-VectorAudio run an HTTP (HTTPS is not supported) server on 0.0.0.0:49080 (see below to change the port). 
+VectorAudio run an HTTP server on 0.0.0.0:49080 (see below to change the port). 
 
 Two endpoints are implemented:
 
